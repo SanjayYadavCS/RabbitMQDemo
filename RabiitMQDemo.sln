@@ -3,11 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36301.6 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MQDemo", "MQDemo.csproj", "{677B0CD4-E621-4784-8A09-A5D773BB931C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MQDemo", "MQDemo\MQDemo.csproj", "{677B0CD4-E621-4784-8A09-A5D773BB931C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MQCunsumer", "..\MQCunsumer\MQCunsumer.csproj", "{D96C8D05-2C13-4D6D-BC33-5DADEC44AD15}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MQCunsumer", "MQCunsumer\MQCunsumer.csproj", "{68521DA5-81BA-6037-3D61-A0999995AF28}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MQConsumerConsole", "..\MQConsumerConsole\MQConsumerConsole.csproj", "{C1CED527-FF8D-475C-8232-E05F0F1FD066}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MQConsumerConsole", "MQConsumerConsole\MQConsumerConsole.csproj", "{C1CED527-FF8D-475C-8232-E05F0F1FD066}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -19,10 +19,10 @@ Global
 		{677B0CD4-E621-4784-8A09-A5D773BB931C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{677B0CD4-E621-4784-8A09-A5D773BB931C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{677B0CD4-E621-4784-8A09-A5D773BB931C}.Release|Any CPU.Build.0 = Release|Any CPU
-		{D96C8D05-2C13-4D6D-BC33-5DADEC44AD15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{D96C8D05-2C13-4D6D-BC33-5DADEC44AD15}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{D96C8D05-2C13-4D6D-BC33-5DADEC44AD15}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{D96C8D05-2C13-4D6D-BC33-5DADEC44AD15}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68521DA5-81BA-6037-3D61-A0999995AF28}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68521DA5-81BA-6037-3D61-A0999995AF28}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68521DA5-81BA-6037-3D61-A0999995AF28}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68521DA5-81BA-6037-3D61-A0999995AF28}.Release|Any CPU.Build.0 = Release|Any CPU
 		{C1CED527-FF8D-475C-8232-E05F0F1FD066}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{C1CED527-FF8D-475C-8232-E05F0F1FD066}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C1CED527-FF8D-475C-8232-E05F0F1FD066}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -32,6 +32,6 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {744034DD-15AD-404D-9107-2B9038C00995}
+		SolutionGuid = {34F707F7-0D44-46D0-99CD-6FC6BFFD5C14}
 	EndGlobalSection
 EndGlobal
