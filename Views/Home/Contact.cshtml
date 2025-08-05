@@ -1,0 +1,29 @@
+﻿@{
+    ViewBag.Title = "Contact";
+}
+<main aria-labelledby="title">
+
+    @using (Html.BeginForm("AddMessage", "Home", FormMethod.Get))
+    {
+
+
+        <input type="submit" value="Send" />
+
+        <div class="form-horizontal">
+            <h4>RouteConfig</h4>
+            <hr />
+            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+            <div class="form-group">
+                @Html.Label("Message",new {@class="label"})
+                @Html.TextArea("message", new { @class = "form-control" })
+            </div>
+            <div class="form-group mt-2">
+                <div class="col-md-offset-2 col-md-10">
+                    <input type="submit" value="Send" class="btn btn-primary" />
+                </div>
+            </div>
+        </div>
+    }
+
+
+</main>
